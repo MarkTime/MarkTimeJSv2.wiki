@@ -2,7 +2,7 @@ This page is about me! John Board that is... This tells you a little about who I
 
 ### About Me
 
-I've been "programming" since I was 7, and I've been doing robotics since about 2008. I'm a Sergeant at the 26th Brisbane Boy's Brigade Company. I've had experience, but I am not experienced in about 20 languages, including Python, Spin, and Java.
+I've been "programming" since I was 7, and I've been doing robotics since about 2008. I'm a Sergeant at the 26th Brisbane Boy's Brigade Company. I've had experience, but I am not experienced in about 20 languages, including Python, [Spin](http://en.wikipedia.org/wiki/Parallax_Propeller), and Java.
 
 ### My Involvement
 
