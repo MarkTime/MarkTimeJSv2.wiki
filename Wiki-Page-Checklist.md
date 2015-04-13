@@ -11,5 +11,4 @@ This page is aimed at assisting the writing of wiki pages for this wiki. It help
 * If required a "further reading" section should be provided at the bottom of the document
 * Any pages with the 'old' footer code (does not end with '© 2013-2014 The MarkTime Team') should be fixed to contain the new one below.
 * Each document should have a footer with the following code:
-    <br>
-    > <sub>[Home](https://github.com/MarkTime/MarkTimeJS/wiki/Home) | [About MarkTimeJS](https://github.com/MarkTime/MarkTimeJS/wiki/About) | [Setup Guide](https://github.com/MarkTime/MarkTimeJS/wiki/Setup) | [Technical Documentation](https://github.com/MarkTime/MarkTimeJS/wiki/Technical-Documentation) | Copywrite © 2013-2014 [The MarkTime Team](https://github.com/MarkTime/MarkTimeJS/wiki/MarkTime-Team)</sub>
+    <sub>[[Home]] | [[About MarkTimeJS|About]] | [[[Setup Guide|Setup]] | [[Technical Documentation]] | Copyright © 2013-2014 [[The MarkTime Team|MarkTime Team]]</sub>
