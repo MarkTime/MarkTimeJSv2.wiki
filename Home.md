@@ -5,6 +5,6 @@ This wiki is the main source of information about MarkTimeJSv2. It provides info
 [[About MarkTimeJSv2|About]] | [[Setup Guide|Setup]] | [[Technical Documentation|Technical-Documentation]]
 --- | --- | ---
 Introducing MarkTimeJSv2 - why we built it, and what it does | Instructions for setting up MarkTimeJSv2 | Detailed technical documentation on MarkTimeJS for Developers
-# Questions or need help?
+## Questions or need help?
 
 Contact us at marktimeapp@gmail.com!
