@@ -17,6 +17,7 @@ The API manager provides the ability to manage APIs. It is used to access APIs, 
 * `API.add(name, constructor)`
 * `API.get(name, params...)``
 * `API.has(name)`
+
 ### API.add
 
 This function provides the ability to add an API to the manager. This function consists of two parameters:
