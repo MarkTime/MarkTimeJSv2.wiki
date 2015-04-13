@@ -9,7 +9,3 @@ This page is aimed at assisting the writing of wiki pages for this wiki. It help
 * Links to anything outside assumed knowledge should be provided
 * Any images or videos that would assist in the illustration of a point could be included
 * If required a "further reading" section should be provided at the bottom of the document
-* Any pages with the 'old' footer code (does not end with '© 2013-2014 The MarkTime Team') should be fixed to contain the new one below.
-* Each document should have a footer with the following code:
-
-`<sub>[[Home]] | [[About MarkTimeJS|About]] | [[[Setup Guide|Setup]] | [[Technical Documentation]] | Copyright © 2013-2014 [[The MarkTime Team|MarkTime Team]]</sub>`
