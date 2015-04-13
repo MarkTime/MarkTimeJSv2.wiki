@@ -1,0 +1,1 @@
+<sub>[[Home]] | [[About MarkTimeJS|About]] | [[[Setup Guide|Setup]] | [[Technical Documentation]] | Copyright © 2013-2015 [[The MarkTime Team|MarkTime Team]]</sub>
